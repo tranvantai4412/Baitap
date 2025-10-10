@@ -2,7 +2,7 @@
 
 namespace Bai01
 {
-    partial class Form1
+    partial class Dashboard
     {
         /// <summary>
         /// Required designer variable.
@@ -40,6 +40,7 @@ namespace Bai01
             this.btnBai7 = new System.Windows.Forms.Button();
             this.btnBai8 = new System.Windows.Forms.Button();
             this.btnBai31 = new System.Windows.Forms.Button();
+            this.label2 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // label1
@@ -68,7 +69,7 @@ namespace Bai01
             // btnBai2
             // 
             this.btnBai2.BackColor = System.Drawing.Color.Yellow;
-            this.btnBai2.Location = new System.Drawing.Point(68, 179);
+            this.btnBai2.Location = new System.Drawing.Point(68, 165);
             this.btnBai2.Name = "btnBai2";
             this.btnBai2.Size = new System.Drawing.Size(223, 59);
             this.btnBai2.TabIndex = 2;
@@ -144,20 +145,31 @@ namespace Bai01
             // 
             // btnBai31
             // 
-            this.btnBai31.Location = new System.Drawing.Point(68, 310);
+            this.btnBai31.BackColor = System.Drawing.Color.Yellow;
+            this.btnBai31.Location = new System.Drawing.Point(68, 309);
             this.btnBai31.Name = "btnBai31";
-            this.btnBai31.Size = new System.Drawing.Size(223, 51);
+            this.btnBai31.Size = new System.Drawing.Size(223, 54);
             this.btnBai31.TabIndex = 9;
             this.btnBai31.Text = "Bài 3.1";
-            this.btnBai31.UseVisualStyleBackColor = true;
+            this.btnBai31.UseVisualStyleBackColor = false;
             this.btnBai31.Click += new System.EventHandler(this.btnBai31_Click);
             // 
-            // Form1
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(358, 122);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(51, 20);
+            this.label2.TabIndex = 10;
+            this.label2.Text = "label2";
+            // 
+            // Dashboard
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.label2);
             this.Controls.Add(this.btnBai31);
             this.Controls.Add(this.btnBai8);
             this.Controls.Add(this.btnBai7);
@@ -168,9 +180,11 @@ namespace Bai01
             this.Controls.Add(this.btnBai2);
             this.Controls.Add(this.btnBai1);
             this.Controls.Add(this.label1);
-            this.Name = "Form1";
+            this.Name = "Dashboard";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Form1";
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -187,6 +201,7 @@ namespace Bai01
         private System.Windows.Forms.Button btnBai8;
         private EventHandler label1_Click;
         private System.Windows.Forms.Button btnBai31;
+        private System.Windows.Forms.Label label2;
     }
 }
 

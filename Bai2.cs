@@ -45,8 +45,8 @@ namespace Bai01
                 if (so3 < min) min = so3;
 
 
-                lblSoLonNhat.Text = max.ToString();
-                lblSoNhoNhat.Text = min.ToString();
+                txtMax.Text = max.ToString();
+                txtMin.Text = min.ToString();
             }
         }
 
@@ -60,8 +60,18 @@ namespace Bai01
             txtSothunhat.Text = "";
             txtSothuhai.Text = "";
             txtSothuba.Text = "";
-            lblSoLonNhat.Text = "";
-            lblSoNhoNhat.Text = "";
+            txtMin.Text = "";
+            txtMax.Text = "";
+        }
+
+        private void textBox2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void textBox1_TextChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -30,7 +30,7 @@
         {
             this.l = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
-            this.btnSoNguyen = new System.Windows.Forms.TextBox();
+            this.txtSoNguyen = new System.Windows.Forms.TextBox();
             this.banThoat = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
             this.txtKetQua = new System.Windows.Forms.Label();
@@ -55,16 +55,17 @@
             this.label2.TabIndex = 1;
             this.label2.Text = "Kết quả";
             // 
-            // btnSoNguyen
+            // txtSoNguyen
             // 
-            this.btnSoNguyen.Location = new System.Drawing.Point(282, 79);
-            this.btnSoNguyen.Name = "btnSoNguyen";
-            this.btnSoNguyen.Size = new System.Drawing.Size(122, 26);
-            this.btnSoNguyen.TabIndex = 2;
+            this.txtSoNguyen.Location = new System.Drawing.Point(282, 79);
+            this.txtSoNguyen.Name = "txtSoNguyen";
+            this.txtSoNguyen.Size = new System.Drawing.Size(122, 26);
+            this.txtSoNguyen.TabIndex = 2;
+            this.txtSoNguyen.TextChanged += new System.EventHandler(this.btnSoNguyen_TextChanged);
             // 
             // banThoat
             // 
-            this.banThoat.Location = new System.Drawing.Point(596, 202);
+            this.banThoat.Location = new System.Drawing.Point(596, 279);
             this.banThoat.Name = "banThoat";
             this.banThoat.Size = new System.Drawing.Size(108, 43);
             this.banThoat.TabIndex = 24;
@@ -74,7 +75,7 @@
             // 
             // btnXoa
             // 
-            this.btnXoa.Location = new System.Drawing.Point(596, 291);
+            this.btnXoa.Location = new System.Drawing.Point(596, 197);
             this.btnXoa.Name = "btnXoa";
             this.btnXoa.Size = new System.Drawing.Size(108, 43);
             this.btnXoa.TabIndex = 23;
@@ -110,10 +111,11 @@
             this.Controls.Add(this.txtKetQua);
             this.Controls.Add(this.banThoat);
             this.Controls.Add(this.btnXoa);
-            this.Controls.Add(this.btnSoNguyen);
+            this.Controls.Add(this.txtSoNguyen);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.l);
             this.Name = "Bai3";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Bai3";
             this.Load += new System.EventHandler(this.Bai3_Load);
             this.ResumeLayout(false);
@@ -125,7 +127,7 @@
 
         private System.Windows.Forms.Label l;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox btnSoNguyen;
+        private System.Windows.Forms.TextBox txtSoNguyen;
         private System.Windows.Forms.Button banThoat;
         private System.Windows.Forms.Button btnXoa;
         private System.Windows.Forms.Label txtKetQua;

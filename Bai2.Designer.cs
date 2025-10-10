@@ -31,9 +31,7 @@
             this.txtSothuba = new System.Windows.Forms.TextBox();
             this.txtSothuhai = new System.Windows.Forms.TextBox();
             this.txtSothunhat = new System.Windows.Forms.TextBox();
-            this.lblSoNhoNhat = new System.Windows.Forms.Label();
             this.label6 = new System.Windows.Forms.Label();
-            this.lblSoLonNhat = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
@@ -41,6 +39,8 @@
             this.btnTim = new System.Windows.Forms.Button();
             this.btnXoa = new System.Windows.Forms.Button();
             this.banThoat = new System.Windows.Forms.Button();
+            this.txtMax = new System.Windows.Forms.TextBox();
+            this.txtMin = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // txtSothuba
@@ -64,15 +64,6 @@
             this.txtSothunhat.Size = new System.Drawing.Size(85, 26);
             this.txtSothunhat.TabIndex = 17;
             // 
-            // lblSoNhoNhat
-            // 
-            this.lblSoNhoNhat.Location = new System.Drawing.Point(607, 336);
-            this.lblSoNhoNhat.Name = "lblSoNhoNhat";
-            this.lblSoNhoNhat.Size = new System.Drawing.Size(151, 33);
-            this.lblSoNhoNhat.TabIndex = 16;
-            this.lblSoNhoNhat.Text = "label7";
-            this.lblSoNhoNhat.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
             // label6
             // 
             this.label6.Location = new System.Drawing.Point(473, 336);
@@ -81,15 +72,6 @@
             this.label6.TabIndex = 15;
             this.label6.Text = "Số nhỏ nhất";
             this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblSoLonNhat
-            // 
-            this.lblSoLonNhat.Location = new System.Drawing.Point(196, 336);
-            this.lblSoLonNhat.Name = "lblSoLonNhat";
-            this.lblSoLonNhat.Size = new System.Drawing.Size(151, 33);
-            this.lblSoLonNhat.TabIndex = 14;
-            this.lblSoLonNhat.Text = "label5";
-            this.lblSoLonNhat.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // label4
             // 
@@ -156,25 +138,44 @@
             this.banThoat.UseVisualStyleBackColor = true;
             this.banThoat.Click += new System.EventHandler(this.banThoat_Click);
             // 
+            // txtMax
+            // 
+            this.txtMax.Location = new System.Drawing.Point(207, 327);
+            this.txtMax.Multiline = true;
+            this.txtMax.Name = "txtMax";
+            this.txtMax.Size = new System.Drawing.Size(182, 42);
+            this.txtMax.TabIndex = 23;
+            this.txtMax.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
+            // 
+            // txtMin
+            // 
+            this.txtMin.Location = new System.Drawing.Point(607, 327);
+            this.txtMin.Multiline = true;
+            this.txtMin.Name = "txtMin";
+            this.txtMin.Size = new System.Drawing.Size(158, 42);
+            this.txtMin.TabIndex = 24;
+            this.txtMin.TextChanged += new System.EventHandler(this.textBox2_TextChanged);
+            // 
             // Bai2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.txtMin);
+            this.Controls.Add(this.txtMax);
             this.Controls.Add(this.banThoat);
             this.Controls.Add(this.btnXoa);
             this.Controls.Add(this.btnTim);
             this.Controls.Add(this.txtSothuba);
             this.Controls.Add(this.txtSothuhai);
             this.Controls.Add(this.txtSothunhat);
-            this.Controls.Add(this.lblSoNhoNhat);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.lblSoLonNhat);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);
             this.Name = "Bai2";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Bai2";
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -186,9 +187,7 @@
         private System.Windows.Forms.TextBox txtSothuba;
         private System.Windows.Forms.TextBox txtSothuhai;
         private System.Windows.Forms.TextBox txtSothunhat;
-        private System.Windows.Forms.Label lblSoNhoNhat;
         private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label lblSoLonNhat;
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.Label label2;
@@ -196,5 +195,7 @@
         private System.Windows.Forms.Button btnTim;
         private System.Windows.Forms.Button btnXoa;
         private System.Windows.Forms.Button banThoat;
+        private System.Windows.Forms.TextBox txtMax;
+        private System.Windows.Forms.TextBox txtMin;
     }
 }

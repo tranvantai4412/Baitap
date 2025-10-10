@@ -17,44 +17,19 @@ namespace Bai01
             InitializeComponent();
         }
 
-        private void Bai1_Load(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
-
-        }
-
-        private void label1_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label4_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label5_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label6_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label7_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
+            int a, b;
+            int sum = 0;
+            if (!int.TryParse(txtSoA.Text, out a) || !int.TryParse(txtSoB.Text, out b))
+            {
+                MessageBox.Show("Vui lòng nhập số nguyên hợp lệ!");
+            }
+            else
+            {
+                sum = a + b;
+            }
+            txtKetQua.Text = sum.ToString();
         }
     }
 }

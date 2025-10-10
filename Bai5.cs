@@ -63,19 +63,33 @@ namespace Bai01
             }
             else if (cboLuaChon.SelectedIndex == 1)
             {
+
                 if (!int.TryParse(txtSoA.Text, out a) || !int.TryParse(txtSoB.Text, out b))
                 {
                     MessageBox.Show("Vui lòng nhập số nguyên hợp lệ!");
                     return;
                 }
 
+                int x = a - b;
+
+                if (x <= 0)
+                {
+                    MessageBox.Show("Giai thừa A - B phải lớn hơn 0 để tính!");
+                    return;
+                }
+                int Giaithua = 1;
+                for (int i = x; i > 0; i--)
+                {
+                    Giaithua *= i;
+                }
                 int sum = 0;
                 for(int i =  1; i <= b; i++)
                 {
                     sum += (int)Math.Pow(a, i);
-                }    
-
-                txtKetQua.Text = sum.ToString();
+                }
+                txtKetQua.Clear();
+                txtKetQua.AppendText("(A - B)! = " + Giaithua + Environment.NewLine);
+                txtKetQua.AppendText("A^1 + A^2 + A^B = " + sum + Environment.NewLine);
             }
         }
 

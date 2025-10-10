@@ -114,6 +114,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.l);
             this.Name = "Bai3_1";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Bai3_1";
             this.ResumeLayout(false);
             this.PerformLayout();

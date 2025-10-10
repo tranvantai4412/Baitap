@@ -102,8 +102,11 @@ namespace Bai01
                 if (clbGhe.GetItemChecked(i))
                 {
                     string ghe = clbGhe.Items[i].ToString();
-                    if (ghe.Contains("Đã bán")) continue; // bỏ qua ghế đã bán
-
+                    if (ghe.Contains("Đã bán"))
+                    {
+                        MessageBox.Show("Ghế đã bán!");
+                        continue; // bỏ qua ghế đã bán
+                    }
                     gheChon.Add(ghe);
                     tongTien += TinhGiaVe(ghe, giaChuan);
 
