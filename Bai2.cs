@@ -24,17 +24,15 @@ namespace Bai01
 
         private void btnTim_Click(object sender, EventArgs e)
         {
-            if (txtSothunhat.Text == "" || txtSothuhai.Text == "" || txtSothuba.Text == "")
+            int so1, so2, so3;
+    
+            if (!int.TryParse(txtSothunhat.Text, out so1) || !int.TryParse(txtSothuhai.Text, out so2) || !int.TryParse(txtSothuba.Text, out so3))
             {
-                MessageBox.Show("Vui lòng nhập đúng số nguyên!", "Lỗi nhập liệu", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                MessageBox.Show("Vui lòng nhập đúng số nguyên!", "Lỗi nhập liệu");
+                return;
             }
             else
             {
-                int so1 = int.Parse(txtSothunhat.Text);
-                int so2 = int.Parse(txtSothuhai.Text);
-                int so3 = int.Parse(txtSothuba.Text);
-
-
                 int max = so1;
                 int min = so1;
 

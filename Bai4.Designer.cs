@@ -59,6 +59,7 @@
             this.btnThoat.TabIndex = 1;
             this.btnThoat.Text = "Thoat";
             this.btnThoat.UseVisualStyleBackColor = true;
+            this.btnThoat.Click += new System.EventHandler(this.btnThoat_Click);
             // 
             // btnMua
             // 

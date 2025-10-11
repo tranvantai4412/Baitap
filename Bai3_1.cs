@@ -24,21 +24,26 @@ namespace Bai01
 
         private void btnDoc_Click(object sender, EventArgs e)
         {
-            string input = txtSoNguyen.Text.Trim();
-
-            if (!long.TryParse(input, out long number) || number < 0 || number > 999999999999)
+            int input;
+            if (!int.TryParse(txtSoNguyen.Text, out input))
             {
-                lblKetQua.Text = "Vui lòng nhập số nguyên có tối đa 12 chữ số!";
+                MessageBox.Show(" Vui lòng nhập đúng số nguyên");
                 return;
             }
 
-            if (number == 0)
+            if (input < 0 || input > 999999999999)
+            {
+                MessageBox.Show("Vui lòng nhập số nguyên có tối đa 12 chữ số và lớn 0!");
+                return;
+            }
+
+            if (input == 0)
             {
                 lblKetQua.Text = "Không";
                 return;
             }
 
-            lblKetQua.Text = DocSoTien(number);
+            lblKetQua.Text = DocSoTien(input);
         }
 
         private string DocSoTien(long number)
@@ -113,6 +118,11 @@ namespace Bai01
         {
             txtSoNguyen.Text = "";
             lblKetQua.Text = "";
+        }
+
+        private void Bai3_1_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

@@ -80,7 +80,7 @@
             // 
             this.txtSoNguyen.Location = new System.Drawing.Point(268, 98);
             this.txtSoNguyen.Name = "txtSoNguyen";
-            this.txtSoNguyen.Size = new System.Drawing.Size(175, 26);
+            this.txtSoNguyen.Size = new System.Drawing.Size(223, 26);
             this.txtSoNguyen.TabIndex = 29;
             // 
             // label2
@@ -95,11 +95,11 @@
             // l
             // 
             this.l.AutoSize = true;
-            this.l.Location = new System.Drawing.Point(110, 98);
+            this.l.Location = new System.Drawing.Point(57, 101);
             this.l.Name = "l";
-            this.l.Size = new System.Drawing.Size(143, 20);
+            this.l.Size = new System.Drawing.Size(205, 20);
             this.l.TabIndex = 27;
-            this.l.Text = "Nhập số từ 0 đến 9";
+            this.l.Text = "Nhập số có tối đa 12 chữ số";
             // 
             // Bai3_1
             // 
@@ -116,6 +116,7 @@
             this.Name = "Bai3_1";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Bai3_1";
+            this.Load += new System.EventHandler(this.Bai3_1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 

@@ -1,62 +1,62 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\CoVua\\Bai01\\",
+  "WorkspaceRootPath": "D:\\CoVua\\Lab01\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai5.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai3_1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai7.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\bai01\\dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:dashboard.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|d:\\covua\\lab01\\bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45DCAD1A-A754-4771-9CBC-3B56C66FB4A4}|Bai01.csproj|solutionrelative:bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -66,180 +66,179 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Bai1.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai1.cs",
-              "RelativeDocumentMoniker": "Bai1.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai1.cs [Design]",
-              "RelativeToolTip": "Bai1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:21:37.351Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Bai4.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai4.cs",
-              "RelativeDocumentMoniker": "Bai4.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai4.cs [Design]",
-              "RelativeToolTip": "Bai4.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:21:26.329Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Dashboard.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Dashboard.cs",
-              "RelativeDocumentMoniker": "Dashboard.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Dashboard.cs [Design]",
-              "RelativeToolTip": "Dashboard.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:01:48.794Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Dashboard.cs",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Dashboard.cs",
-              "RelativeDocumentMoniker": "Dashboard.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Dashboard.cs",
-              "RelativeToolTip": "Dashboard.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAwwBsAAAAAAAAAAAAAAA==",
+              "Title": "Bai4.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai4.cs",
+              "RelativeDocumentMoniker": "Bai4.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai4.cs",
+              "RelativeToolTip": "Bai4.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAArwK0AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:01:16.876Z",
+              "WhenOpened": "2025-10-11T07:29:49.597Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "Bai3.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai3.cs",
-              "RelativeDocumentMoniker": "Bai3.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai3.cs [Design]",
-              "RelativeToolTip": "Bai3.cs [Design]",
+              "Title": "Bai5.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai5.cs",
+              "RelativeDocumentMoniker": "Bai5.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai5.cs [Design]",
+              "RelativeToolTip": "Bai5.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:21:30.58Z",
+              "WhenOpened": "2025-10-11T07:28:57.29Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai4.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai4.cs",
+              "RelativeDocumentMoniker": "Bai4.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai4.cs [Design]",
+              "RelativeToolTip": "Bai4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:28:56.288Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "Bai3_1.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai3_1.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai3_1.cs",
               "RelativeDocumentMoniker": "Bai3_1.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai3_1.cs [Design]",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai3_1.cs [Design]",
               "RelativeToolTip": "Bai3_1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:21:28.288Z",
+              "WhenOpened": "2025-10-11T07:28:55.427Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Bai6.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai6.cs",
-              "RelativeDocumentMoniker": "Bai6.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai6.cs [Design]",
-              "RelativeToolTip": "Bai6.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:21:23.761Z",
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Bai7.cs",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai7.cs",
-              "RelativeDocumentMoniker": "Bai7.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai7.cs",
-              "RelativeToolTip": "Bai7.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAhwFMAAABYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:14:19.367Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
               "Title": "Bai7.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai7.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai7.cs",
               "RelativeDocumentMoniker": "Bai7.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai7.cs [Design]",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai7.cs [Design]",
               "RelativeToolTip": "Bai7.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:14:16.262Z",
+              "WhenOpened": "2025-10-11T06:41:27.693Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 3,
               "Title": "Bai8.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai8.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai8.cs",
               "RelativeDocumentMoniker": "Bai8.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai8.cs [Design]",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai8.cs [Design]",
               "RelativeToolTip": "Bai8.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:14:12.916Z",
+              "WhenOpened": "2025-10-11T07:10:34.545Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Dashboard.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Dashboard.cs",
+              "RelativeDocumentMoniker": "Dashboard.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Dashboard.cs [Design]",
+              "RelativeToolTip": "Dashboard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:28:40.477Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Bai5.cs",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai5.cs",
-              "RelativeDocumentMoniker": "Bai5.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai5.cs",
-              "RelativeToolTip": "Bai5.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAAYwFsAAABXAAAAAAAAAA==",
+              "Title": "Bai3.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai3.cs",
+              "RelativeDocumentMoniker": "Bai3.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai3.cs [Design]",
+              "RelativeToolTip": "Bai3.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:05:40.743Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Bai5.cs [Design]",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Bai5.cs",
-              "RelativeDocumentMoniker": "Bai5.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Bai5.cs [Design]",
-              "RelativeToolTip": "Bai5.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:05:34.921Z",
+              "WhenOpened": "2025-10-11T07:28:54.523Z",
               "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "Bai2.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai2.cs",
+              "RelativeDocumentMoniker": "Bai2.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai2.cs [Design]",
+              "RelativeToolTip": "Bai2.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:01:55.943Z",
+              "WhenOpened": "2025-10-11T07:28:53.332Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Bai1.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai1.cs",
+              "RelativeDocumentMoniker": "Bai1.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai1.cs [Design]",
+              "RelativeToolTip": "Bai1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:28:52.39Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Bai8.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai8.cs",
+              "RelativeDocumentMoniker": "Bai8.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai8.cs",
+              "RelativeToolTip": "Bai8.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwBUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T07:10:37.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bai7.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai7.cs",
+              "RelativeDocumentMoniker": "Bai7.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai7.cs",
+              "RelativeToolTip": "Bai7.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:41:34.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bai6.cs",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai6.cs",
+              "RelativeDocumentMoniker": "Bai6.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai6.cs",
+              "RelativeToolTip": "Bai6.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwGYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-11T06:34:32.996Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 13,
-              "Title": "Dashboard.Designer.cs",
-              "DocumentMoniker": "D:\\CoVua\\Bai01\\Dashboard.Designer.cs",
-              "RelativeDocumentMoniker": "Dashboard.Designer.cs",
-              "ToolTip": "D:\\CoVua\\Bai01\\Dashboard.Designer.cs",
-              "RelativeToolTip": "Dashboard.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Title": "Bai6.cs [Design]",
+              "DocumentMoniker": "D:\\CoVua\\Lab01\\Bai6.cs",
+              "RelativeDocumentMoniker": "Bai6.cs",
+              "ToolTip": "D:\\CoVua\\Lab01\\Bai6.cs [Design]",
+              "RelativeToolTip": "Bai6.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-10T08:01:38.244Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-10-11T06:34:14.797Z",
+              "EditorCaption": " [Design]"
             }
           ]
         }

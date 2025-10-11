@@ -24,6 +24,7 @@ namespace Bai01
             if (!int.TryParse(txtSoA.Text, out a) || !int.TryParse(txtSoB.Text, out b))
             {
                 MessageBox.Show("Vui lòng nhập số nguyên hợp lệ!");
+                return;
             }
             else
             {
